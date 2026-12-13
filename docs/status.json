@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-14T07:50:26+09:00",
+  "generatedAt": "2026-12-14T08:00:26+09:00",
   "current": {
-    "checkedAt": "2026-12-14T07:49:26+09:00",
+    "checkedAt": "2026-12-14T07:59:26+09:00",
     "status": "success",
-    "latencyMs": 751,
+    "latencyMs": 790,
     "message": "ログイン確認成功",
     "checkType": "primary-window"
   },
@@ -19,6 +19,76 @@
     "failCount": 0
   },
   "history": [
+    {
+      "checkedAt": "2026-12-14T07:59:26+09:00",
+      "status": "success",
+      "latencyMs": 790,
+      "message": "ログイン確認成功",
+      "checkType": "primary-window"
+    },
+    {
+      "checkedAt": "2026-12-14T07:58:26+09:00",
+      "status": "success",
+      "latencyMs": 945,
+      "message": "ログイン確認成功",
+      "checkType": "primary-window"
+    },
+    {
+      "checkedAt": "2026-12-14T07:57:26+09:00",
+      "status": "success",
+      "latencyMs": 814,
+      "message": "ログイン確認成功",
+      "checkType": "primary-window"
+    },
+    {
+      "checkedAt": "2026-12-14T07:56:26+09:00",
+      "status": "success",
+      "latencyMs": 737,
+      "message": "ログイン確認成功",
+      "checkType": "primary-window"
+    },
+    {
+      "checkedAt": "2026-12-14T07:55:26+09:00",
+      "status": "success",
+      "latencyMs": 781,
+      "message": "ログイン確認成功",
+      "checkType": "primary-window"
+    },
+    {
+      "checkedAt": "2026-12-14T07:54:26+09:00",
+      "status": "success",
+      "latencyMs": 872,
+      "message": "ログイン確認成功",
+      "checkType": "primary-window"
+    },
+    {
+      "checkedAt": "2026-12-14T07:53:26+09:00",
+      "status": "success",
+      "latencyMs": 996,
+      "message": "ログイン確認成功",
+      "checkType": "primary-window"
+    },
+    {
+      "checkedAt": "2026-12-14T07:52:26+09:00",
+      "status": "success",
+      "latencyMs": 945,
+      "message": "ログイン確認成功",
+      "checkType": "primary-window"
+    },
+    {
+      "checkedAt": "2026-12-14T07:51:27+09:00",
+      "status": "success",
+      "latencyMs": 767,
+      "message": "ログイン確認成功",
+      "checkType": "primary-window"
+    },
+    {
+      "checkedAt": "2026-12-14T07:50:26+09:00",
+      "status": "success",
+      "latencyMs": 775,
+      "message": "ログイン確認成功",
+      "checkType": "primary-window"
+    },
     {
       "checkedAt": "2026-12-14T07:49:26+09:00",
       "status": "success",
@@ -786,76 +856,6 @@
       "checkedAt": "2026-12-13T07:53:26+09:00",
       "status": "success",
       "latencyMs": 507,
-      "message": "ログイン確認成功",
-      "checkType": "primary-window"
-    },
-    {
-      "checkedAt": "2026-12-13T07:52:26+09:00",
-      "status": "success",
-      "latencyMs": 499,
-      "message": "ログイン確認成功",
-      "checkType": "primary-window"
-    },
-    {
-      "checkedAt": "2026-12-13T07:51:26+09:00",
-      "status": "success",
-      "latencyMs": 482,
-      "message": "ログイン確認成功",
-      "checkType": "primary-window"
-    },
-    {
-      "checkedAt": "2026-12-13T07:50:26+09:00",
-      "status": "success",
-      "latencyMs": 519,
-      "message": "ログイン確認成功",
-      "checkType": "primary-window"
-    },
-    {
-      "checkedAt": "2026-12-13T07:49:26+09:00",
-      "status": "success",
-      "latencyMs": 517,
-      "message": "ログイン確認成功",
-      "checkType": "primary-window"
-    },
-    {
-      "checkedAt": "2026-12-13T07:48:26+09:00",
-      "status": "success",
-      "latencyMs": 489,
-      "message": "ログイン確認成功",
-      "checkType": "primary-window"
-    },
-    {
-      "checkedAt": "2026-12-13T07:47:26+09:00",
-      "status": "success",
-      "latencyMs": 670,
-      "message": "ログイン確認成功",
-      "checkType": "primary-window"
-    },
-    {
-      "checkedAt": "2026-12-13T07:46:26+09:00",
-      "status": "success",
-      "latencyMs": 586,
-      "message": "ログイン確認成功",
-      "checkType": "primary-window"
-    },
-    {
-      "checkedAt": "2026-12-13T07:45:27+09:00",
-      "status": "success",
-      "latencyMs": 560,
-      "message": "ログイン確認成功",
-      "checkType": "primary-window"
-    },
-    {
-      "checkedAt": "2026-12-13T07:44:26+09:00",
-      "status": "success",
-      "latencyMs": 569,
-      "message": "ログイン確認成功",
-      "checkType": "primary-window"
-    },
-    {
-      "checkedAt": "2026-12-13T07:43:26+09:00",
-      "status": "success",
-      "latencyMs": 555,
       "message": "ログイン確認成功",
       "checkType": "primary-window"
     }
