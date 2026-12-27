@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-27T15:10:23+09:00",
+  "generatedAt": "2026-12-27T16:10:23+09:00",
   "current": {
-    "checkedAt": "2026-12-27T15:00:23+09:00",
+    "checkedAt": "2026-12-27T16:00:23+09:00",
     "status": "success",
-    "latencyMs": 549,
+    "latencyMs": 591,
     "message": "ログイン確認成功",
     "checkType": "outside-hourly"
   },
@@ -19,6 +19,13 @@
     "failCount": 0
   },
   "history": [
+    {
+      "checkedAt": "2026-12-27T16:00:23+09:00",
+      "status": "success",
+      "latencyMs": 591,
+      "message": "ログイン確認成功",
+      "checkType": "outside-hourly"
+    },
     {
       "checkedAt": "2026-12-27T15:00:23+09:00",
       "status": "success",
@@ -851,13 +858,6 @@
       "latencyMs": 593,
       "message": "ログイン確認成功",
       "checkType": "outside-hourly"
-    },
-    {
-      "checkedAt": "2026-12-26T09:00:23+09:00",
-      "status": "success",
-      "latencyMs": 559,
-      "message": "ログイン確認成功",
-      "checkType": "primary-window"
     }
   ]
 }
